@@ -1,0 +1,42 @@
+[
+  {
+    "user_id": "U01",
+    "top_5_recommendations": [
+      "Drama_03",
+      "SciFi_03",
+      "Fantasy_03",
+      "Action_01",
+      "Thriller_01"
+    ]
+  },
+  {
+    "user_id": "U02",
+    "top_5_recommendations": [
+      "Comedy_03",
+      "Action_02",
+      "Action_03",
+      "SciFi_02",
+      "Drama_01"
+    ]
+  },
+  {
+    "user_id": "U03",
+    "top_5_recommendations": [
+      "Drama_03",
+      "Drama_02",
+      "Comedy_01",
+      "Thriller_02",
+      "SciFi_03"
+    ]
+  },
+  {
+    "user_id": "U04",
+    "top_5_recommendations": [
+      "Thriller_03",
+      "Action_03",
+      "Comedy_03",
+      "SciFi_01",
+      "Drama_01"
+    ]
+  }
+]
